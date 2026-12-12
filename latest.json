@@ -1,7 +1,7 @@
 {
-  "version": "0.0.0",
-  "release_notes": "Henüz yayınlanmış bir Dawnfall güncellemesi yok.",
-  "download_url": "",
-  "sha256": "",
+  "version": "1.0.2",
+  "release_notes": "Windows otomatik güncelleme sistemi, SHA-256 doğrulaması, Discord Rich Presence ve başlangıç/yükleme ekranı iyileştirmeleri.",
+  "download_url": "https://github.com/Adexar/Dawnfall-Releases/releases/download/1.0.2/Dawnfall_Setup.exe",
+  "sha256": "acca0f56ce767b0399e4081904197ac680649f9518dd3125a81a28f234f845ae",
   "mandatory": false
 }
